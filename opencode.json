@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "GemmaLocal/gemma-4",
+  "provider": {
+    "GemmaLocal": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Gemma 4 Local",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1"
+      },
+      "models": {
+        "gemma-4": {
+          "name": "GemmaLocal: gemma-4-26b-a4b",
+          "limit": {
+            "context": 98304,
+            "output": 16384
+          }
+        }
+      }
+    }
+  }
+}

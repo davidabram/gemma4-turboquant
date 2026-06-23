@@ -1,0 +1,17 @@
+# Cloned third-party repo (see README setup step 3)
+llama-cpp-turboquant/
+
+# GGUF weights anywhere
+*.gguf
+
+# Benchmark / temp files
+long_prompt.txt
+
+# Nix
+result
+.direnv/
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
